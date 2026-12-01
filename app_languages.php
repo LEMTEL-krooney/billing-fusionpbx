@@ -2,99 +2,131 @@
 
 $text['title-billing']['en-us'] = "Billing";
 $text['title-billing']['id'] = "Billing";
+$text['title-billing']['fr-ca'] = "Facturation";
 
 $text['title-billing_rates']['en-us'] = "Rate Management";
 $text['title-billing_rates']['id'] = "Manajemen Tarif";
+$text['title-billing_rates']['fr-ca'] = "Gestion des tarifs";
 
 $text['title-billing_report']['en-us'] = "Billing Report";
 $text['title-billing_report']['id'] = "Laporan Billing";
+$text['title-billing_report']['fr-ca'] = "Rapport de facturation";
 
 $text['title-billing_rate_edit']['en-us'] = "Rate";
 $text['title-billing_rate_edit']['id'] = "Tarif";
+$text['title-billing_rate_edit']['fr-ca'] = "Tarif";
 
 $text['description-billing']['en-us'] = "View billing dashboard, manage rates, and generate reports.";
 $text['description-billing']['id'] = "Lihat dashboard billing, kelola tarif, dan hasilkan laporan.";
+$text['description-billing']['fr-ca'] = "Consulter le tableau de bord de facturation, gérer les tarifs et générer des rapports.";
+
 
 $text['label-summary']['en-us'] = "Summary";
 $text['label-summary']['id'] = "Ringkasan";
+$text['label-summary']['fr-ca'] = "Sommaire";
 
 $text['label-total_calls']['en-us'] = "Total Calls (MTD)";
 $text['label-total_calls']['id'] = "Total Panggilan (MTD)";
+$text['label-total_calls']['fr-ca'] = "Total des appels (mois en cours)";
 
 $text['label-outbound_calls']['en-us'] = "Outbound Calls (MTD)";
 $text['label-outbound_calls']['id'] = "Panggilan Keluar (MTD)";
+$text['label-outbound_calls']['fr-ca'] = "Appels sortants (mois en cours)";
 
 $text['label-unrated_cdrs']['en-us'] = "Unrated CDRs";
 $text['label-unrated_cdrs']['id'] = "CDR Belum Dinilai";
+$text['label-unrated_cdrs']['fr-ca'] = "CDR non tarifés";
 
 $text['label-monthly_cost']['en-us'] = "Monthly Cost (MTD)";
 $text['label-monthly_cost']['id'] = "Biaya Bulanan (MTD)";
+$text['label-monthly_cost']['fr-ca'] = "Coût mensuel (mois en cours)";
 
 $text['label-rates']['en-us'] = "Rates";
 $text['label-rates']['id'] = "Tarif";
+$text['label-rates']['fr-ca'] = "Tarifs";
 
 $text['label-rate_prefix']['en-us'] = "Prefix";
 $text['label-rate_prefix']['id'] = "Prefix";
+$text['label-rate_prefix']['fr-ca'] = "Préfixe";
 
 $text['label-rate_name']['en-us'] = "Destination";
 $text['label-rate_name']['id'] = "Destinasi";
+$text['label-rate_name']['fr-ca'] = "Destination";
 
 $text['label-rate_cost']['en-us'] = "Rate (Rp/min)";
 $text['label-rate_cost']['id'] = "Tarif (Rp/mnt)";
+$text['label-rate_cost']['fr-ca'] = "Tarif (par min)";
 
 $text['label-rate_setup_fee']['en-us'] = "Setup Fee";
 $text['label-rate_setup_fee']['id'] = "Biaya Sambung";
+$text['label-rate_setup_fee']['fr-ca'] = "Frais de connexion";
 
 $text['label-rate_increment']['en-us'] = "Increment (sec)";
 $text['label-rate_increment']['id'] = "Kenaikan (dtk)";
+$text['label-rate_increment']['fr-ca'] = "Incrément (sec)";
 
 $text['label-rate_currency']['en-us'] = "Currency";
 $text['label-rate_currency']['id'] = "Mata Uang";
+$text['label-rate_currency']['fr-ca'] = "Devise";
 
 $text['label-rate_enabled']['en-us'] = "Enabled";
 $text['label-rate_enabled']['id'] = "Aktif";
+$text['label-rate_enabled']['fr-ca'] = "Activé";
 
 $text['label-provider']['en-us'] = "Provider";
 $text['label-provider']['id'] = "Provider";
 
 $text['label-provider_name']['en-us'] = "Provider Name";
 $text['label-provider_name']['id'] = "Nama Provider";
+$text['label-provider']['fr-ca'] = "Fournisseur";
 
 $text['label-destination']['en-us'] = "Destination";
 $text['label-destination']['id'] = "Tujuan";
+$text['label-provider_name']['fr-ca'] = "Nom du fournisseur";
 
 $text['label-duration']['en-us'] = "Duration";
 $text['label-duration']['id'] = "Durasi";
+$text['label-destination']['fr-ca'] = "Destination";
 
 $text['label-billsec']['en-us'] = "Bill Sec";
 $text['label-billsec']['id'] = "Tagih (dtk)";
+$text['label-duration']['fr-ca'] = "Durée";
 
 $text['label-total']['en-us'] = "Total";
 $text['label-total']['id'] = "Total";
+$text['label-billsec']['fr-ca'] = "Durée facturée (sec)";
 
 $text['label-search']['en-us'] = "Search";
 $text['label-search']['id'] = "Cari";
+$text['label-total']['fr-ca'] = "Total";
 
 $text['label-month']['en-us'] = "Month";
 $text['label-month']['id'] = "Bulan";
+$text['label-search']['fr-ca'] = "Rechercher";
 
 $text['label-monthly_report']['en-us'] = "Monthly Report";
 $text['label-monthly_report']['id'] = "Laporan Bulanan";
+$text['label-month']['fr-ca'] = "Mois";
 
 $text['label-cost']['en-us'] = "Cost";
 $text['label-cost']['id'] = "Biaya";
+$text['label-monthly_report']['fr-ca'] = "Rapport mensuel";
 
 $text['label-profit']['en-us'] = "Profit";
 $text['label-profit']['id'] = "Laba";
+$text['label-cost']['fr-ca'] = "Coût";
 
 $text['label-purchase_cost']['en-us'] = "Purchase Cost";
 $text['label-purchase_cost']['id'] = "Biaya Beli";
+$text['label-profit']['fr-ca'] = "Profit";
 
 $text['label-sale_price']['en-us'] = "Sale Price";
 $text['label-sale_price']['id'] = "Harga Jual";
+$text['label-purchase_cost']['fr-ca'] = "Coût d'achat";
 
 $text['button-add_rate']['en-us'] = "Add Rate";
 $text['button-add_rate']['id'] = "Tambah Tarif";
+$text['label-sale_price']['fr-ca'] = "Prix de vente";
 
 $text['button-save_rate']['en-us'] = "Save Rate";
 $text['button-save_rate']['id'] = "Simpan Tarif";
