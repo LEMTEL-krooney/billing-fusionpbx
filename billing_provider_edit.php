@@ -77,7 +77,7 @@
 	}
 
 	if (!empty($_GET["id"]) && is_uuid($_GET["id"]) && empty($_POST["persistformvar"])) {
-		$sql = "select * from v_providers where provider_uuid = :provider_uuid and domain_uuid = :domain_uuid ";
+		$sql = "select * from v_billing_providers where provider_uuid = :provider_uuid and domain_uuid = :domain_uuid ";
 		$parameters['provider_uuid'] = $_GET["id"];
 		$parameters['domain_uuid'] = $_SESSION['domain_uuid'];
 		$row = $database->select($sql, $parameters, 'row');
